@@ -1,10 +1,10 @@
 {
  "version": 1,
  "created_at": "2026-09-30T01:46:30+00:00",
- "updated_at": "2026-12-05T07:35:51+00:00",
+ "updated_at": "2026-12-05T08:20:56+00:00",
  "source": "binance",
  "last_candle_day": "2026-12-04",
- "last_stop_check_ms": 1796456141444,
+ "last_stop_check_ms": 1796458845122,
  "next_id": 3,
  "budgets": {
   "core": 453.57643350945057,
@@ -2143,6 +2143,12 @@
    "total": 951.0171,
    "trade": 497.4407,
    "core": 453.5764
+  },
+  {
+   "ts": "2026-12-05T08:20:56+00:00",
+   "total": 951.0171,
+   "trade": 497.4407,
+   "core": 453.5764
   }
  ],
  "risk": {
@@ -2161,20 +2167,20 @@
   "dist_pct": -37.856144162050356,
   "since": "2026-11-05",
   "candle_day": "2026-12-04",
-  "price_now": 44961.03,
-  "dist_now_pct": -38.59226886492904
+  "price_now": 44838.61,
+  "dist_now_pct": -38.759469982108854
  },
  "radar": [
   {
    "pair": "BTC/USDT",
    "close": 45500.0,
-   "price": 44961.03,
+   "price": 44838.61,
    "max_20d": 68446.21,
    "min_10d": 50855.0,
    "ema200": 73217.21413400667,
    "above_ema": false,
-   "dist_breakout_pct": 52.23452398666135,
-   "dist_exit_pct": 13.1090635601542,
+   "dist_breakout_pct": 52.65016020791011,
+   "dist_exit_pct": 13.417878029671293,
    "status": "BTC abaixo da EMA200",
    "ret_7d_pct": -24.06934888215062,
    "signal_today": false
@@ -2182,13 +2188,13 @@
   {
    "pair": "ETH/USDT",
    "close": 1414.43,
-   "price": 1406.57,
+   "price": 1409.7,
    "max_20d": 1936.49,
    "min_10d": 1480.0,
    "ema200": 2184.0135201087755,
    "above_ema": false,
-   "dist_breakout_pct": 37.674626929338764,
-   "dist_exit_pct": 5.220500934898364,
+   "dist_breakout_pct": 37.3689437468965,
+   "dist_exit_pct": 4.986876640419946,
    "status": "BTC abaixo da EMA200",
    "ret_7d_pct": -14.920480246378897,
    "signal_today": false
@@ -2196,13 +2202,13 @@
   {
    "pair": "SOL/USDT",
    "close": 57.61,
-   "price": 57.55,
+   "price": 57.8,
    "max_20d": 78.5,
    "min_10d": 62.35,
    "ema200": 92.00142979657679,
    "above_ema": false,
-   "dist_breakout_pct": 36.40312771503042,
-   "dist_exit_pct": 8.340573414422249,
+   "dist_breakout_pct": 35.81314878892734,
+   "dist_exit_pct": 7.8719723183391155,
    "status": "BTC abaixo da EMA200",
    "ret_7d_pct": -19.60647502093218,
    "signal_today": false
@@ -2210,13 +2216,13 @@
   {
    "pair": "XRP/USDT",
    "close": 0.7356,
-   "price": 0.7426,
+   "price": 0.7477,
    "max_20d": 1.026,
    "min_10d": 0.8359,
    "ema200": 1.2624595514980474,
    "above_ema": false,
-   "dist_breakout_pct": 38.16321034204147,
-   "dist_exit_pct": 12.563964449232422,
+   "dist_breakout_pct": 37.22081048548882,
+   "dist_exit_pct": 11.796174936471848,
    "status": "BTC abaixo da EMA200",
    "ret_7d_pct": -22.47865950047423,
    "signal_today": false
@@ -2224,13 +2230,13 @@
   {
    "pair": "ADA/USDT",
    "close": 0.1216,
-   "price": 0.1216,
+   "price": 0.1225,
    "max_20d": 0.169,
    "min_10d": 0.1323,
    "ema200": 0.21371154771307527,
    "above_ema": false,
-   "dist_breakout_pct": 38.980263157894754,
-   "dist_exit_pct": 8.799342105263165,
+   "dist_breakout_pct": 37.9591836734694,
+   "dist_exit_pct": 8.000000000000007,
    "status": "BTC abaixo da EMA200",
    "ret_7d_pct": -18.114478114478104,
    "signal_today": false
@@ -2238,13 +2244,13 @@
   {
    "pair": "LINK/USDT",
    "close": 7.562,
-   "price": 7.522,
+   "price": 7.564,
    "max_20d": 9.899,
    "min_10d": 8.152,
    "ema200": 10.584394843707972,
    "above_ema": false,
-   "dist_breakout_pct": 31.60063812815739,
-   "dist_exit_pct": 8.375432065939892,
+   "dist_breakout_pct": 30.869910100475927,
+   "dist_exit_pct": 7.773664727657303,
    "status": "BTC abaixo da EMA200",
    "ret_7d_pct": -19.33866666666666,
    "signal_today": false
@@ -2252,13 +2258,13 @@
   {
    "pair": "AVAX/USDT",
    "close": 5.442,
-   "price": 5.461,
+   "price": 5.486,
    "max_20d": 8.269,
    "min_10d": 5.802,
    "ema200": 8.566795084891611,
    "above_ema": false,
-   "dist_breakout_pct": 51.41915400109869,
-   "dist_exit_pct": 6.2442776048342585,
+   "dist_breakout_pct": 50.729128691214,
+   "dist_exit_pct": 5.760116660590597,
    "status": "BTC abaixo da EMA200",
    "ret_7d_pct": -17.719987904445112,
    "signal_today": false
@@ -2266,34 +2272,34 @@
   {
    "pair": "DOGE/USDT",
    "close": 0.04704,
-   "price": 0.04618,
+   "price": 0.04626,
    "max_20d": 0.06477,
    "min_10d": 0.05221,
    "ema200": 0.08216603900030355,
    "above_ema": false,
-   "dist_breakout_pct": 40.255521870939795,
-   "dist_exit_pct": 13.057600692940664,
+   "dist_breakout_pct": 40.012970168612185,
+   "dist_exit_pct": 12.862083873757024,
    "status": "BTC abaixo da EMA200",
    "ret_7d_pct": -18.545454545454554,
    "signal_today": false
   }
  ],
  "prices": {
-  "BTC/USDT": 44961.03,
-  "ETH/USDT": 1406.57,
-  "SOL/USDT": 57.55,
-  "XRP/USDT": 0.7426,
-  "ADA/USDT": 0.1216,
-  "LINK/USDT": 7.522,
-  "AVAX/USDT": 5.461,
-  "DOGE/USDT": 0.04618
+  "BTC/USDT": 44838.61,
+  "ETH/USDT": 1409.7,
+  "SOL/USDT": 57.8,
+  "XRP/USDT": 0.7477,
+  "ADA/USDT": 0.1225,
+  "LINK/USDT": 7.564,
+  "AVAX/USDT": 5.486,
+  "DOGE/USDT": 0.04626
  },
  "run": {
   "trigger": "schedule",
-  "new_day": true,
+  "new_day": false,
   "candle_day": "2026-12-04",
   "errors": {},
-  "telegram": "ok"
+  "telegram": "sem mensagens nesta execução"
  },
  "btc_history": [
   {

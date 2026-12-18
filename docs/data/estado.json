@@ -1,10 +1,10 @@
 {
  "version": 1,
  "created_at": "2026-09-30T01:46:30+00:00",
- "updated_at": "2026-12-18T05:10:33+00:00",
+ "updated_at": "2026-12-18T05:51:03+00:00",
  "source": "binance",
  "last_candle_day": "2026-12-17",
- "last_stop_check_ms": 1797570621314,
+ "last_stop_check_ms": 1797573050032,
  "next_id": 3,
  "budgets": {
   "core": 453.57643350945057,
@@ -2359,6 +2359,12 @@
    "total": 951.0171,
    "trade": 497.4407,
    "core": 453.5764
+  },
+  {
+   "ts": "2026-12-18T05:51:03+00:00",
+   "total": 951.0171,
+   "trade": 497.4407,
+   "core": 453.5764
   }
  ],
  "risk": {
@@ -2506,10 +2512,10 @@
  },
  "run": {
   "trigger": "schedule",
-  "new_day": true,
+  "new_day": false,
   "candle_day": "2026-12-17",
   "errors": {},
-  "telegram": "ok"
+  "telegram": "sem mensagens nesta execução"
  },
  "btc_history": [
   {
